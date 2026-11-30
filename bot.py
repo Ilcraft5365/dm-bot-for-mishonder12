@@ -11,8 +11,8 @@ async def on_ready():
     d = datetime.date.today().strftime("%A, %B %d")
     p = (
         "Write a short warm good-morning message "
-        "for a friend. Today is " + d + ". "
-        "Under 2 sentences, casual."
+        "for a friend. He has to code a game we are making. Today is " + d + ". "
+        "Under 2 sentences, make it agressive and motivational."
     )
     async with httpx.AsyncClient() as c:
         r = await c.post(
